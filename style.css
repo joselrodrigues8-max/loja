@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(243, 231, 191);
+    margin: 55px;
+    
+
+}
+.imagemproduto{
+    width: 250px;
+    height: 250px;
+    margin: 100px;
+   
+   
+}
+button{
+    width: 110px;
+    height: 40px;
+    background-color: rgb(150, 245, 245);
+    margin: 5px;
+}
+main{
+width: 1000px;
+   background-color: rgb(243, 231, 191);
+}
+div{
+    width: 700px;
+    height: 650px;
+}
+
